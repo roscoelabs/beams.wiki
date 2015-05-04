@@ -1,4 +1,4 @@
-##The Beams Wiki
+#The Beams Wiki
 
 Beams is an open full-stack framework for building media websites, including news sites, blogs, video apps, and so on.
 
