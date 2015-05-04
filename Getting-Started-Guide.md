@@ -1,63 +1,6 @@
-	
-
-<!-- Markup here is based on "Getting Started" page on roscoelabs.com. This is essentially everything that's in that page's body element. For now, I'll just comment out any specific child elements not fit for display/inclusion on the public GitHub wiki. That way, I can keep everything somewhat consistent for usage in both places, at least for the time being. - Pete 
-
-  <ul class="beam navs">
-    <li class="fourcolumn"><a href="../index.html"><img src="../img/RLlogos/white400.png" alt="Roscoe Labs logo"></li>
-    <li class="threecolumn"><a href="../beams">beams</a></li>
-    <li class="threecolumn"><a href="../services">services</a></li>
-    <li class="threecolumn"><a href="../about">about</a></li>
-    <li class="twocolumn"><a href="../blog">blog</a></li>
-    <li>
-		
-		<script>
-  (function() {
-    var cx = '018161908375867075555:h4qdiqecrq8';
-    var gcse = document.createElement('script');
-    gcse.type = 'text/javascript';
-    gcse.async = true;
-    gcse.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') +
-        '//www.google.com/cse/cse.js?cx=' + cx;
-    var s = document.getElementsByTagName('script')[0];
-    s.parentNode.insertBefore(gcse, s);
-  })();
-</script>
-<gcse:search></gcse:search>
-		
-		
-    </li><!-- End list item with search object... -->
-
-<!--  </ul><!-- End navs -->
-
-
-
-<!--  <div class="beam margin-bottom margin-top">
-  
-    <div class="onecolumn"></div>
-    <div class="sixcolumn" id="contents">
-		  <h4>Contents</h4>
-
-      <ul>
-		  <a href="#features"><li>Features</li></a>
-		  <a href="#requirements"><li>Requirements</li></a>
-		  <a href="#optional"><li>Optional Add-Ons</li></a>
-		  <a href="#server"><li>Server Setup</li></a>
-		  <a href="#sitefolder"><li>Using the "Site" Folder</li></a>
-		  <a href="#grid"><li>The Ultraresponsive Grid</li></a>
-		  <a href="#video"><li>Making Video Responsive</li></a>
-		  <a href="#otherdesign"><li>Other Design Matters</li></a>
-		  <a href="#analytics"><li>Audience Analytics</li></a>
-      </ul>
-    </div><!-- End contents-->  
- <!--   <div class="onecolumn"></div>  
-    <div class="elevencolumn">
-  
-  -->
-  
-     <h2>Getting started with Beams</h2>
-     <p>Beams is an open, full-stack framework for building media websites, including news sites, blogs, video apps, et cetera. The current version is 0.2.0, a beta release.</p>
-     <p>Roscoe Labs is the lead developer of Beams, which is free to use under MIT License. We encourage and welcome anyone interested in making the software better to contribute to the project on <a href="https://github.com/roscoelabs">GitHub</a> or participate in the <a href="http://bit.ly/1rF4j0G ">Beams Working Group</a>, an email community for discussing the framework.</p>
-     <p>This guide covers the basics of implementing Beams v0.2.0 within a new website project. Older versions of Beams are outside the scope of this guide, though documentation and release history for them remains available <a href="https://github.com/roscoelabs/beams/releases">on GitHub</a>.</p>
+<p>Beams is an open, full-stack framework for building media websites, including news sites, blogs, video apps, et cetera. The current version is 0.2.0, a beta release.</p>
+<p>Roscoe Labs is the lead developer of Beams, which is free to use under MIT License. We encourage and welcome anyone interested in making the software better to contribute to the project on <a href="https://github.com/roscoelabs">GitHub</a> or participate in the <a href="http://bit.ly/1rF4j0G ">Beams Working Group</a>, an email community for discussing the framework.</p>
+<p>This guide covers the basics of implementing Beams v0.2.0 within a new website project. Older versions of Beams are outside the scope of this guide, though documentation and release history for them remains available <a href="https://github.com/roscoelabs/beams/releases">on GitHub</a>.</p>
      
      <hr class="margin-top margin-bottom">
      
