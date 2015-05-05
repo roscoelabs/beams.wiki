@@ -163,7 +163,7 @@
 <p>Google Analytics was the obvious candidate to start with considering how popular it is around the web.</p>
 <p>The "head" element of the "index.html" file in Beams includes simple boilerplate code to link your site to Google Analytics for tracking. You'll need to customize this code, adding in your account and website ID information.</p> 
 <p  class="margin-bottom">If you wish, you can also set up up custom event trackers for ad clicks or similar events on your site's pages, to get a more granular view of user activity there. The following code illustrates a basic custom event tracker... </p>
-<p><code>< a href=”” onClick=”_gaq.push(['_trackEvent', 'External Link', 'Twitter Link', 'Follow Us - Words']);”>Follow Us< / a ></code></p>
+`< a href=”” onClick=”_gaq.push(['_trackEvent', 'External Link', 'Twitter Link', 'Follow Us - Words']);”>Follow Us< / a >`
 <p>Where the labels used correlate to the following breakdowns in Google Analytics:</p>
 <p><code class="margin-bottom"><em>Category (required), Action (Required), Label 1 (Optional), Label 2 (Optional, not included in example)</em></code></p>
 
