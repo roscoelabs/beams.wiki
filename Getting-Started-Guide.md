@@ -8,6 +8,7 @@
     <li><a href="#requirements">Requirements</a></li>
     <li><a href="#optional">Optional Additions</a></li>
     <li><a href="#server">Server Setup</a></li> 
+    <li><a href="#bserver">Installing Beams Server Scripts</a></li> 
   </ul>
 <hr>
 <h4 id="features">Features</h4>
@@ -46,19 +47,39 @@
 <h4 id="server">Server Setup</h4>
 <p>Of course, the first step is to install Nginx, Node.js, and the other necessary software on your machine. There are a number of installation methods documented around the Web for each of these pieces, but we'll walk through a couple good ones here briefly.</p> 
 <p>On Roscoe Labs' Ubuntu test servers, we installed Nginx using the following commands:</p>
-<code>Add-apt-repository ppa:nginx/development</code>
-<code>Apt-get update && apt-get install nginx</code>
+<p><code>Add-apt-repository ppa:nginx/development</code></p>
+<p><code>Apt-get update && apt-get install nginx</code></p>
+<p><code>Apt-get update && apt-get install nginx</code></p>
+<p>This installed the current version of Nginx on our machine. (V1.7.11 as of May 1, 2015.)</p>
+<p>To install Node, with its package manager npm included, we ran the following commands:</p>
+<p><code>curl -sL https://deb.nodesource.com/setup | sudo bash -</code></p>
+<p><code>sudo apt-get install nodejs</code></p>
+<p>This installed Node v0.10.38, with npm v1.4.28 bundled in. These are stable versions, so they'll work fine to run Beams. But they're not the very latest.</p>
+<p>If you're running a different OS for which the above commands aren't valid, or if you prefer to use a desktop download over command line, the current version of Node bundled with npm is available for download via <a href="http://nodejs.org/download/ ">the Node project homepage</a>. Page includes install files for Linux, OS X, and Windows.</p>
+<p class="margin-bottom">Once you've installed Node.js and npm, you'll want to install Express, the leading framework for Web apps on Node.</p> 
+<p>Command to get the latest version of Express is:</p>
+<p><code>sudo npm install express</code></p>
+<p>Now install Forever, a plugin to keep your node app running persistently:</p>
+<p><code>sudo npm install forever</code></p>
+<p>Next, we highly recommend installing the database MongoDB, following the instructions maintained on that projects main site <a href="http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
+">here</a>.</p>
+<p>The Mongo install has a few more steps than the other pieces mentioned above, which is why it's just better to share the link for that one. But the instructions that community maintains are stellar and worked like a charm to get a current version of the database on our Ubuntu server. You can also find links on the Mongo site for installs on other operating systems, if necessary for your project.</p>
+<p>Next you'll want to install the Node plugin Mongoskin, which provides a handy wrapper for MongoDB database queries.</p>
+<p><code>sudo npm install mongoskin</code></p>
+<p>Finally, you'll want to install Apache Bench, a handy testing tool:</p>
+<p><code>sudo apt-get install apache2-utils</code></p>
+<p>This covers all the prerequisites. In subsequent sections of this guide, we'll cover usage of the code in the Beams framework itself.</p>
+<p><a href="#contents">Back to top ^</a></p>
+<hr>
+<h4 id="bserver">Installing Beams Server Scripts</h4>
+<p></p>
 
-<p>the current versions of both Node and npm in one bundle using the following command. (This command should also work for Unix-based systems like OS X):</p>
-     <code>sudo apt-get install nodejs</code>
-     <p class="margin-top">If you're running a different OS, or if you prefer to use a desktop download over command line, the current version of Node bundled with npm is available for download via <a href="http://nodejs.org/download/ ">the Node project homepage</a>. Page includes install files for Linux, OS X, and Windows.</p>
-     <p class="margin-bottom">Once you've installed Node.js and npm, you'll want to install Express. Command to get the latest version is:</p>
-     <code>sudo npm install express</code>
-     <p class="margin-bottom margin-top">Now install Forever:</p>
-     <code>sudo npm install forever</code>
-     <p class="margin-bottom margin-top">Now we're ready to start the Beams server! Navigate via the terminal to the directory where the file beamsserver.js is located and enter the following command:</p>
+<p>Now we're ready to start the Beams server! Navigate via the terminal to the directory where the file beamsserver.js is located and enter the following command:</p>
+
+
+
      <code>forever start beamsserver.js --watch</code>
-     <p class="margin-top">That's it. Server should now be running, and you should see a confirmation message in your command line that reads: "Eureka! Server is running at port 80." It should also be watching for file changes, to help on projects where site content is changing frequently.</p>
+   <p class="margin-top">That's it. Server should now be running, and you should see a confirmation message in your command line that reads: "Eureka! Server is running at port 80." It should also be watching for file changes, to help on projects where site content is changing frequently.</p>
      <p>After starting, beamsserver.js will serve up any web pages in its sibling folder labeled "site." To speed up page loading, the server uses Express to gzip content and Node's built-in fs module to read photo and video files server-side prior to receiving client requests.</p>
      <p class="margin-top margin-bottom">If you ever need to stop the server, type:</p>
      <code>forever stop beamsserver.js</code>
