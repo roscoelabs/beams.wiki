@@ -7,6 +7,7 @@
     <li><a href="#features">Features</a></li>
     <li><a href="#requirements">Requirements</a></li>
     <li><a href="#optional">Optional Additions</a></li>
+    <li><a href="#server">Server Setup</a></li> 
   </ul>
 <hr>
 <h4 id="features">Features</h4>
@@ -35,24 +36,14 @@
 <p><a href="#contents">Back to top ^</a></p>
 <hr>
 <h4 id="optional">Optional Additions</h4>
-     <p>Optionally, installing the following software on your machine may provide additional functionality to your Beams site, though it's not required to get up and running:</p>
-     <ul>
-       <li><strong>Ubuntu 12.10 or later.</strong> Ubuntu is the <a href="http://www.ubuntu.com">operating system</a> we've tested Beams on, and we run it on our production server for roscoelabs.com as well. (If Ubuntu isn't your cup of tea, no worries. Beams should work fine on other Linux distros, OS X, or Windows as well.)</li> 
-       <li><strong>PHP.</strong> A scripting technology compatible with content-management systems like WordPress and Drupal. By default, Beams is built to use Node.js and other JavaScript libraries for scripting, but you can certainly install PHP instead if your project requires it.</a></li>
+<p>Optionally, installing the following software on your machine may provide extra functionality to your Beams site, though it's not required to get up and running:</p>
+<ul>
+  <li><strong>Ubuntu 12.10 or later.</strong> Ubuntu is the <a href="http://www.ubuntu.com">operating system</a> we've tested Beams on, and we run it on our production server for roscoelabs.com as well. (If Ubuntu isn't your cup of tea, no worries. Beams should work fine on other Linux distros, OS X, or Windows as well.)</li> 
+  <li><strong>PHP.</strong> A scripting technology compatible with content-management systems like WordPress and Drupal. By default, Beams is built to use Node.js and other JavaScript libraries for scripting, but you can certainly install PHP instead if your project requires it.</a></li>
      </ul>
 <p><a href="#contents">Back to top ^</a></p>
 <hr>
-
-
-
-
-     <a href="#contents"><p>Back to top ^</p></a>
-
-
-     <hr class="margin-top margin-bottom">
-
-
-     <h4 class="margin-top" id="server">Server Setup</h4>
+<h4 id="server">Server Setup</h4>
      <p>Of course, the first step is to install Node.js, npm, and Nginx on your machine. There are a number of installation methods documented around the Web, but we'll walk through a couple good ones here briefly.</p> 
      <p>On our Ubuntu test servers, we installed the current versions of both Node and npm in one bundle using the following command. (This command should also work for Unix-based systems like OS X):</p>
      <code>sudo apt-get install nodejs</code>
@@ -174,58 +165,3 @@
     <code class="margin-bottom"><em>Category (required), Action (Required), Label 1 (Optional), Label 2 (Optional, not included in example)</em></code>
 
      
-<!-- 
-     <a href="#contents"><p>Back to top ^</p></a>
-
-
-
-
- <!-- 
-   </div><!-- End 14col container-->
-<!-- 
-  </div> <!-- End beam with main content -->
-
-
-<!-- 
-<hr class="margin-top margin-bottom">
-
-<div class="beam margin-bottom margin-top padded-bottom padded-top footer">
-
-
-  <div class="ninecolumn padded-bottom">
-    <p>All site content (c) Roscoe Labs, 2014-2015. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons 4.0</a>. </p>
-    <p>Beams software (c) Peter McKay, 2014-2015. Licensed under <a href="http://opensource.org/licenses/MIT">MIT License</a>.</p>  
-  </div><!-- End 9column container-->
-  
-<!-- 
-  <span class="sixcolumn"></span>
-  
-  <div class="fivecolumn">
-
-	<h6 class="margin-bottom">Connect</h6>
-    <span  class="ghbutton"><a href="https://github.com/roscoelabs"><img src="../img/octocat.png" alt="GitHub logo"></a></span>
-    <a href="../rss/everything.xml"><img src="../img/rss.jpg" alt="RSS logo"></a>
-    <a href="https://twitter.com/roscoe_labs"><img src="../img/twitter.jpg" alt="Twitter logo"></a>
-    <a href="https://facebook.com/roscoelabs"><img src="../img/fb.jpg" alt="Facebook logo"></a>
-  </div><!-- End 4column container-->
-	
-  
- <!-- 
-
-</div><!-- End beam-->
-
-<!-- <style>
-	
-  #contents {
-	  background: #EDEDED;
-	  padding: 1em;
-	  margin-top: 0.5em;
-	  margin-bottom: 0.5em;
-	  }
-	  
-	code {display: block}
-	  
-</style>
-
--->
-
