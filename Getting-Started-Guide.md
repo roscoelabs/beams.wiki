@@ -4,11 +4,11 @@
 <hr>
 <h4 id="contents">Contents</h4>
   <ul>
-    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#features">Features</a></li>
-    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#requirements">Requirements</a></li>
-    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#optional">Optional Additions</a></li>
-    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#server">Server Setup</a></li> 
-    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#beamsserver">Installing Beams Server Scripts</a></li> 
+    <li>Features</li>
+    <li>Requirements</li>
+    <li>Optional Additions</li>
+    <li>Server Setup</li> 
+    <li>Installing Beams Server Scripts</li> 
   </ul>
 <hr>
 <h4 id="features">Features</h4>
@@ -56,7 +56,7 @@
 <p><code>sudo apt-get install nodejs</code></p>
 <p>This installed Node v0.10.38, with npm v1.4.28 bundled in. These are stable versions, so they'll work fine to run Beams. But they're not the very latest.</p>
 <p>If you're running a different OS for which the above commands aren't valid, or if you prefer to use a desktop download over command line, the current version of Node bundled with npm is available for download via <a href="http://nodejs.org/download/ ">the Node project homepage</a>. Page includes install files for Linux, OS X, and Windows.</p>
-<p class="margin-bottom">Once you've installed Node.js and npm, you'll want to install Express, the leading framework for Web apps on Node.</p> 
+<p>Once you've installed Node.js and npm, you'll want to install Express, the leading framework for Web apps on Node.</p> 
 <p>Command to get the latest version of Express is:</p>
 <p><code>sudo npm install express</code></p>
 <p>Now install Forever, a plugin to keep your node app running persistently:</p>
@@ -73,6 +73,12 @@
 <hr>
 <h4 id="beamsserver">Installing Beams Server Scripts</h4>
 <p></p>
+
+
+
+
+
+
 
 <p>Now we're ready to start the Beams server! Navigate via the terminal to the directory where the file beamsserver.js is located and enter the following command:</p>
 
