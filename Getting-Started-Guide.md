@@ -2,19 +2,19 @@
 <p>Roscoe Labs is the lead developer of Beams, which is free to use under MIT License. They encourage and welcome anyone interested in making the software better to contribute to the project on <a href="https://github.com/roscoelabs/beams">GitHub</a> or participate in the <a href="http://bit.ly/1rF4j0G ">Beams Working Group</a>, an email community for discussing the framework.</p>
 <p>This guide covers the basics of implementing Beams v0.2.0 within a new website project. Older versions of Beams are outside the scope of this guide, though documentation and release history for them remain available <a href="https://github.com/roscoelabs/beams/releases">on GitHub</a>.</p>
 <hr>
-####Contents
+<h4>Contents</h4>
   <ul>
-    <li>Item 1</li>
+    <li>Features</li>
     <li>Item 1</li>
     <li>Item 1</li>
     <li>Item 1</li>
   <ul>
+
 <hr>
+<h5>Contents</h5>
 
 
 
-     <h4 class="margin-top" id="features">Features</h4>
-     <ul>
 		 
 		 
 	   <li><strong>Secure server using Nginx and Node.js.</strong> A simple, fast server script to get your project up and running quickly using HTTPS. A basic website file structure is also included for serving static pages of content.</li>
