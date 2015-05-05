@@ -6,6 +6,7 @@
   <ul>
     <li><a href="#features">Features</a></li>
     <li><a href="#requirements">Requirements</a></li>
+    <li><a href="#optional">Optional Additions</a></li>
   </ul>
 <hr>
 <h4 id="features">Features</h4>
@@ -20,9 +21,9 @@
 <hr>
 <h4 id="requirements">Requirements</h4>
 <p>To implement Beams, you'll need a computer to use as a server that has the following installed:</p>
-  <ul
+  <ul>
     <li><strong>A valid SSL certificate.</strong>You'll have to buy one of these from a certificate authority like Comodo, DigiCert, etc. Be sure to follow the issuer's install instructions carefully.</li>
-    <li><strong>Nginx v1.7.11 or later.</strong>This part of the stack handles HTTPS verification and, if your project calls for it, enhancfed load balancing to handle heavy traffic.</li>
+    <li><strong>Nginx v1.7.11 or later.</strong>This part of the stack handles HTTPS verification and, if your project calls for it, enhanced load balancing to handle heavy traffic.</li>
     <li><strong>Node.js 0.10.38 or later.</strong> Popular server-side JavaScript platform that uses Google's V8 engine.</li>
     <li><strong>npm 1.4.28 or later.</strong> The node package manager. Helps add modules that enhance functionality of the stock version of Node.js.</li>
     <li><strong>Express 4.12.3 or later. </strong> Add-on Node.js module for building full-featured Web apps.</li>
@@ -30,15 +31,20 @@
     <li><strong>MongoDB v3.0.1 or later.</strong> A document-oriented NoSQL database.</li>
     <li><strong>Mongoskin v1.4.13 or later.</strong> Node.js plugin/driver to aid integration with MongoDB.</li>
   </ul>     
-     <p>We'll walk through step-by-step installation of these required Node tools in subsequent sections of this document.</p>
-     
-     
-     <h4 class="margin-top" id="optional">Optional Add-Ons</h4>
+<p>We'll walk through step-by-step installation of these tools in subsequent sections of this guide.</p>
+<p><a href="#contents">Back to top ^</a></p>
+<hr>
+<h4 id="optional">Optional Additions</h4>
      <p>Optionally, installing the following software on your machine may provide additional functionality to your Beams site, though it's not required to get up and running:</p>
      <ul>
        <li><strong>Ubuntu 12.10 or later.</strong> Ubuntu is the <a href="http://www.ubuntu.com">operating system</a> we've tested Beams on, and we run it on our production server for roscoelabs.com as well. (If Ubuntu isn't your cup of tea, no worries. Beams should work fine on other Linux distros, OS X, or Windows as well.)</li> 
        <li><strong>PHP.</strong> A scripting technology compatible with content-management systems like WordPress and Drupal. By default, Beams is built to use Node.js and other JavaScript libraries for scripting, but you can certainly install PHP instead if your project requires it.</a></li>
      </ul>
+<p><a href="#contents">Back to top ^</a></p>
+<hr>
+
+
+
 
      <a href="#contents"><p>Back to top ^</p></a>
 
