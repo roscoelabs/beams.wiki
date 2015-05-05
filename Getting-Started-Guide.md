@@ -4,11 +4,11 @@
 <hr>
 <h4 id="#contents">Contents</h4>
   <ul>
-    <li><a href="#features">Features</a></li>
-    <li><a href="#requirements">Requirements</a></li>
-    <li><a href="#optional">Optional Additions</a></li>
-    <li><a href="#server">Server Setup</a></li> 
-    <li><a href="#beamsserver">Installing Beams Server Scripts</a></li> 
+    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#features">Features</a></li>
+    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#requirements">Requirements</a></li>
+    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#optional">Optional Additions</a></li>
+    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#server">Server Setup</a></li> 
+    <li><a href="https://github.com/roscoelabs/beams/wiki/Getting-Started-Guide#beamsserver">Installing Beams Server Scripts</a></li> 
   </ul>
 <hr>
 <h4 id="#features">Features</h4>
