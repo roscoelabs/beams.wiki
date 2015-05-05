@@ -8,7 +8,7 @@
     <li><a href="#requirements">Requirements</a></li>
     <li><a href="#optional">Optional Additions</a></li>
     <li><a href="#server">Server Setup</a></li> 
-    <li><a href="#bserver">Installing Beams Server Scripts</a></li> 
+    <li><a href="#beamsserver">Installing Beams Server Scripts</a></li> 
   </ul>
 <hr>
 <h4 id="features">Features</h4>
@@ -71,7 +71,7 @@
 <p>This covers all the prerequisites. In subsequent sections of this guide, we'll cover usage of the code in the Beams framework itself.</p>
 <p><a href="#contents">Back to top ^</a></p>
 <hr>
-<h4 id="bserver">Installing Beams Server Scripts</h4>
+<h4 id="beamsserver">Installing Beams Server Scripts</h4>
 <p></p>
 
 <p>Now we're ready to start the Beams server! Navigate via the terminal to the directory where the file beamsserver.js is located and enter the following command:</p>
