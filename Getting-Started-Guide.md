@@ -2,7 +2,7 @@
 <p>Roscoe Labs is the lead developer of Beams, which is free to use under MIT License. They encourage and welcome anyone interested in making the software better to contribute to the project on <a href="https://github.com/roscoelabs/beams">GitHub</a> or participate in the <a href="http://bit.ly/1rF4j0G ">Beams Working Group</a>, an email community for discussing the framework.</p>
 <p>This guide covers the basics of implementing Beams v0.2.0 within a new website project. Older versions of Beams are outside the scope of this guide, though documentation and release history for them remain available <a href="https://github.com/roscoelabs/beams/releases">on GitHub</a>.</p>
 <hr>
-<h4>Contents</h4>
+<h4 id="contents">Contents</h4>
   <ul>
     <li><a href="#features">Features</a></li>
     <li>Item 1</li>
@@ -10,15 +10,16 @@
     <li>Item 1</li>
   </ul>
 <hr>
-<h4 id="#features">Features</h4>
+<h4 id="features">Features</h4>
+<p>The key features of Beams are as follows: </p>
 <ul>
   <li><strong>Secure server using Nginx and Node.js.</strong> A simple, fast server script to get your project up and running quickly using HTTPS. A basic website file structure is also included for serving static pages of content.</li>
   <li><strong>Ultraresponsive layout.</strong> Layout is based on a 20-column, 4,000-pixel grid. This allows elegant resizing of elements on any size screen, from a large TV down to a smartphone. Video players are also responsive, including support for embedded players for YouTube, Vimeo, and self-hosted HTML5 video.</li>     
   <li><strong>Default typefaces from Google Fonts.</strong>  We use Merriweather for headlines and Open Sans for pretty much everything else. (Of course, implementers should feel free to change these to something else if your project requires.)</li>       
-       <li><strong>jQuery 2.1.3.</strong> The framework's beams-client.js file includes a full, minified copy of this popular JavaScript library so your project can quickly call functions from it.</li>       
-     </ul>
-     
-     <a href="#contents"><p>Back to top ^</p></a>
+   <li><strong>jQuery 2.1.3.</strong> The framework's beams-client.js file includes a full, minified copy of this popular JavaScript library so your project can quickly call functions from it.</li>       
+</ul>
+
+<a href="#contents"><p>Back to top ^</p></a>
 
 
 
