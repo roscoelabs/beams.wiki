@@ -1,6 +1,3 @@
-<style>
-  li {background: red;}
-</style>
 <p>Beams is an open, full-stack framework for building media websites, including news sites, blogs, video apps, et cetera. The current version is 0.2.0, a beta release.</p>
 <p>Roscoe Labs is the lead developer of Beams, which is free to use under MIT License. They encourage and welcome anyone interested in making the software better to contribute to the project on <a href="https://github.com/roscoelabs/beams">GitHub</a> or participate in the <a href="http://bit.ly/1rF4j0G ">Beams Working Group</a>, an email community for discussing the framework.</p>
 <p>This guide covers the basics of implementing Beams v0.2.0 within a new website project. Older versions of Beams are outside the scope of this guide, though documentation and release history for them remain available <a href="https://github.com/roscoelabs/beams/releases">on GitHub</a>.</p>
@@ -8,9 +5,7 @@
 <h4 id="contents">Contents</h4>
   <ul>
     <li><a href="#features">Features</a></li>
-    <li>Item 1</li>
-    <li>Item 1</li>
-    <li>Item 1</li>
+    <li><a href="#requirements">Requirements</a></li>
   </ul>
 <hr>
 <h4 id="features">Features</h4>
@@ -22,25 +17,19 @@
    <li><strong>jQuery 2.1.3.</strong> The framework's beams-client.js file includes a full, minified copy of this popular JavaScript library so your project can quickly call functions from it.</li>       
 </ul>
 <p><a href="#contents">Back to top ^</a></p>
-
-
-
-     <hr class="margin-top margin-bottom">
-
-
-
-     <h4 class="margin-top" id="requirements">Requirements</h4>
-     <p>To implement Beams, you'll need a computer to use as a server that has the following software installed:</p>
-     <ul>
-       <li><strong>A valid SSL certificate.</strong>You'll have to buy one of these from a certificate authority like Comodo, DigiCert, etc. Be sure to follow the issuer's install instructions carefully.</li>
-       <li><strong>Nginx v1.7.11 or later.</strong>This part of the stack handles HTTPS verification and, if your project calls for it, enhancfed load balancing to handle heavy traffic.</li>
-       <li><strong>Node.js 0.10.38 or later.</strong> Popular server-side JavaScript platform that uses Google's V8 engine.</li>
-       <li><strong>npm 1.4.28 or later.</strong> The node package manager. Helps add modules that enhance functionality of the stock version of Node.js.</li>
-       <li><strong>Express 4.12.3 or later. </strong> Add-on Node.js module for building full-featured Web apps.</li>
-       <li><strong>Forever 0.14.1 or later. </strong> Add-on Node.js module that keeps the server running persistently.</li>
-       <li><strong>MongoDB v3.0.1 or later.</strong> A document-oriented NoSQL database.</li>
-       <li><strong>Mongoskin v1.4.13 or later.</strong> Node.js plugin/driver to aid integration with MongoDB.</li>
-     </ul>     
+<hr>
+<h4 id="requirements">Requirements</h4>
+<p>To implement Beams, you'll need a computer to use as a server that has the following installed:</p>
+  <ul
+    <li><strong>A valid SSL certificate.</strong>You'll have to buy one of these from a certificate authority like Comodo, DigiCert, etc. Be sure to follow the issuer's install instructions carefully.</li>
+    <li><strong>Nginx v1.7.11 or later.</strong>This part of the stack handles HTTPS verification and, if your project calls for it, enhancfed load balancing to handle heavy traffic.</li>
+    <li><strong>Node.js 0.10.38 or later.</strong> Popular server-side JavaScript platform that uses Google's V8 engine.</li>
+    <li><strong>npm 1.4.28 or later.</strong> The node package manager. Helps add modules that enhance functionality of the stock version of Node.js.</li>
+    <li><strong>Express 4.12.3 or later. </strong> Add-on Node.js module for building full-featured Web apps.</li>
+    <li><strong>Forever 0.14.1 or later. </strong> Add-on Node.js module that keeps the server running persistently.</li>
+    <li><strong>MongoDB v3.0.1 or later.</strong> A document-oriented NoSQL database.</li>
+    <li><strong>Mongoskin v1.4.13 or later.</strong> Node.js plugin/driver to aid integration with MongoDB.</li>
+  </ul>     
      <p>We'll walk through step-by-step installation of these required Node tools in subsequent sections of this document.</p>
      
      
