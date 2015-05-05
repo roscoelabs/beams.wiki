@@ -32,7 +32,7 @@ To implement Beams, you'll need a computer to use as a server that has the follo
 
 - **Mongoskin v1.4.13 or later.** Node.js plugin/driver to aid integration with MongoDB.
 
-For full installation and usage instructions, see the "Getting Started" <a href="http://bit.ly/1KazCZv">guide</a> posted separately on this wiki.
+For full installation and usage instructions, see the "Getting Started" <a href="http://bit.ly/1QhkJsm">guide</a> posted separately on this wiki.
 
 <a href="https://roscoelabs.com">Roscoe Labs</a> is the lead developer of Beams, which is free to use under MIT License. 
 
