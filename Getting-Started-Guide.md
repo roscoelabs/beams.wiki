@@ -18,8 +18,7 @@
   <li><strong>Default typefaces from Google Fonts.</strong>  We use Merriweather for headlines and Open Sans for pretty much everything else. (Of course, implementers should feel free to change these to something else if your project requires.)</li>       
    <li><strong>jQuery 2.1.3.</strong> The framework's beams-client.js file includes a full, minified copy of this popular JavaScript library so your project can quickly call functions from it.</li>       
 </ul>
-
-<a href="#contents"><p>Back to top ^</p></a>
+<p><a href="#contents">Back to top ^</a></p>
 
 
 
