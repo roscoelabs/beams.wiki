@@ -44,14 +44,12 @@
 <p><a href="#contents">Back to top ^</a></p>
 <hr>
 <h4 id="server">Server Setup</h4>
-     <p>Of course, the first step is to install Nginx, Node.js, and the other necessary software on your machine. There are a number of installation methods documented around the Web for each of these pieces, but we'll walk through a couple good ones here briefly.</p> 
-     <p>On Roscoe Labs' Ubuntu test servers, we installed Nginx using the following commands:</p>
-
+<p>Of course, the first step is to install Nginx, Node.js, and the other necessary software on your machine. There are a number of installation methods documented around the Web for each of these pieces, but we'll walk through a couple good ones here briefly.</p> 
+<p>On Roscoe Labs' Ubuntu test servers, we installed Nginx using the following commands:</p>
 <code>Add-apt-repository ppa:nginx/development</code>
 <code>Apt-get update && apt-get install nginx</code>
 
-
-the current versions of both Node and npm in one bundle using the following command. (This command should also work for Unix-based systems like OS X):</p>
+<p>the current versions of both Node and npm in one bundle using the following command. (This command should also work for Unix-based systems like OS X):</p>
      <code>sudo apt-get install nodejs</code>
      <p class="margin-top">If you're running a different OS, or if you prefer to use a desktop download over command line, the current version of Node bundled with npm is available for download via <a href="http://nodejs.org/download/ ">the Node project homepage</a>. Page includes install files for Linux, OS X, and Windows.</p>
      <p class="margin-bottom">Once you've installed Node.js and npm, you'll want to install Express. Command to get the latest version is:</p>
