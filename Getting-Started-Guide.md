@@ -2,7 +2,7 @@
 <p>Roscoe Labs is the lead developer of Beams, which is free to use under MIT License. They encourage and welcome anyone interested in making the software better to contribute to the project on <a href="https://github.com/roscoelabs/beams">GitHub</a> or participate in the <a href="http://bit.ly/1rF4j0G ">Beams Working Group</a>, an email community for discussing the framework.</p>
 <p>This guide covers the basics of implementing Beams v0.2.0 within a new website project. Older versions of Beams are outside the scope of this guide, though documentation and release history for them remain available <a href="https://github.com/roscoelabs/beams/releases">on GitHub</a>.</p>
 <hr>
-<h4 id="contents">Contents</h4>
+<h4 id="#contents">Contents</h4>
   <ul>
     <li><a href="#features">Features</a></li>
     <li><a href="#requirements">Requirements</a></li>
@@ -11,7 +11,7 @@
     <li><a href="#beamsserver">Installing Beams Server Scripts</a></li> 
   </ul>
 <hr>
-<h4 id="features">Features</h4>
+<h4 id="#features">Features</h4>
 <p>The key features of Beams are as follows: </p>
 <ul>
   <li><strong>Secure server using Nginx and Node.js.</strong> A simple, fast server script to get your project up and running quickly using HTTPS. A basic website file structure is also included for serving static pages of content.</li>
@@ -21,7 +21,7 @@
 </ul>
 <p><a href="#contents">Back to top ^</a></p>
 <hr>
-<h4 id="requirements">Requirements</h4>
+<h4 id="#requirements">Requirements</h4>
 <p>To implement Beams, you'll need a computer to use as a server that has the following installed:</p>
   <ul>
     <li><strong>A valid SSL certificate.</strong>You'll have to buy one of these from a certificate authority like Comodo, DigiCert, etc. Be sure to follow the issuer's install instructions carefully.</li>
@@ -36,7 +36,7 @@
 <p>We'll walk through step-by-step installation of these tools in subsequent sections of this guide.</p>
 <p><a href="#contents">Back to top ^</a></p>
 <hr>
-<h4 id="optional">Optional Additions</h4>
+<h4 id="#optional">Optional Additions</h4>
 <p>Optionally, installing the following software on your machine may provide extra functionality to your Beams site, though it's not required to get up and running:</p>
 <ul>
   <li><strong>Ubuntu 12.10 or later.</strong> Ubuntu is the <a href="http://www.ubuntu.com">operating system</a> we've tested Beams on, and we run it on our production server for roscoelabs.com as well. (If Ubuntu isn't your cup of tea, no worries. Beams should work fine on other Linux distros, OS X, or Windows as well.)</li> 
@@ -44,7 +44,7 @@
      </ul>
 <p><a href="#contents">Back to top ^</a></p>
 <hr>
-<h4 id="server">Server Setup</h4>
+<h4 id="#server">Server Setup</h4>
 <p>Of course, the first step is to install Nginx, Node.js, and the other necessary software on your machine. There are a number of installation methods documented around the Web for each of these pieces, but we'll walk through a couple good ones here briefly.</p> 
 <p>On Roscoe Labs' Ubuntu test servers, we installed Nginx using the following commands:</p>
 <p><code>Add-apt-repository ppa:nginx/development</code></p>
@@ -71,7 +71,7 @@
 <p>This covers all the prerequisites. In subsequent sections of this guide, we'll cover usage of the code in the Beams framework itself.</p>
 <p><a href="#contents">Back to top ^</a></p>
 <hr>
-<h4 id="beamsserver">Installing Beams Server Scripts</h4>
+<h4 id="#beamsserver">Installing Beams Server Scripts</h4>
 <p></p>
 
 <p>Now we're ready to start the Beams server! Navigate via the terminal to the directory where the file beamsserver.js is located and enter the following command:</p>
