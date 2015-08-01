@@ -54,7 +54,6 @@
 <p>On Roscoe Labs' Ubuntu test servers, we installed Nginx using the following commands:</p>
 <p><code>Add-apt-repository ppa:nginx/development</code></p>
 <p><code>Apt-get update && apt-get install nginx</code></p>
-<p><code>Apt-get update && apt-get install nginx</code></p>
 <p>This installed the current version of Nginx on our machine. (V1.7.11 as of May 1, 2015.)</p>
 <p>To install Node, with its package manager npm included, we ran the following commands:</p>
 <p><code>curl -sL https://deb.nodesource.com/setup | sudo bash -</code></p>
