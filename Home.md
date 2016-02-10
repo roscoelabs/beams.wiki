@@ -1,8 +1,6 @@
 #The Beams Wiki
 
-Beams is an open full-stack framework for building media websites, including news sites, blogs, video apps, and so on.
-
-It includes the following features:
+Beams is an open, full-stack framework for building websites. It includes the following features:
 
 - **Secure server using Nginx and Node.js.** A simple, fast server script to get your project up and running quickly using HTTPS. A basic website file structure is also included for serving static pages of content.
 
